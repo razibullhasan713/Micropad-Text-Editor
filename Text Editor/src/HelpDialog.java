@@ -7,7 +7,7 @@ public class HelpDialog extends JDialog {
         setSize(450, 320);
         setLocationRelativeTo(parent);
 
-        // Original HTML content preserved
+        // HTML Content Preserved
         String htmlContent = "<html><body style='font-family: Arial; padding: 12px; color: #333;'>"
                 + "<h2 style='color: #2c3e50; border-bottom: 2px solid #3498db;'>MicroPad Editor Help</h2>"
                 + "<p><b>Developer Documentation & Features:</b></p>"

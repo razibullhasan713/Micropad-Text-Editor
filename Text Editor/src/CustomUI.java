@@ -3,7 +3,7 @@ import java.awt.*;
 
 public class CustomUI {
 
-    // Applies dark theme styling to MenuBar and ToolBar
+    // MenuBar এবং ToolBar-এর জন্য Custom Dark Theme Apply করে
     public static void applyCustomTheme(JMenuBar menuBar, JToolBar toolBar) {
         Color darkBg = new Color(50, 52, 54);
         menuBar.setBackground(darkBg);
@@ -21,7 +21,7 @@ public class CustomUI {
         toolBar.setBorder(BorderFactory.createEmptyBorder(2, 5, 2, 5));
     }
 
-    // Creates toolbar buttons with top icon and bottom label
+    // ToolBar Button তৈরির Helper Method (Top Icon & Bottom Text)
     public static JButton createToolbarButton(String text, String symbol, Color iconColor) {
         JButton button = new JButton();
         button.setLayout(new BorderLayout());
